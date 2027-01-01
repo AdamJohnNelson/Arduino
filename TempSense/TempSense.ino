@@ -12,6 +12,6 @@ int main(void)
   {
     float ReadValue = (((mV * (float)analogRead(A0)) - 500) / 10);
     Serial.println(ReadValue);
-    _delay_ms(500);
+    _delay_ms(1000);
   }
 }
